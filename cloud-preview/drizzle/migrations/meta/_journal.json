@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797515604814,
+      "tag": "0000_create_antibio_guard_intelligence",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797515693882,
+      "tag": "0001_add_atomic_synthetic_import",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797516794190,
+      "tag": "0002_fix_synthetic_reset_safe_deletes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797517156941,
+      "tag": "0003_scope_selected_reads_to_explicit_demo_records",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797517299490,
+      "tag": "0004_preserve_demo_scope_in_result_evidence",
+      "breakpoints": true
+    }
+  ]
+}
